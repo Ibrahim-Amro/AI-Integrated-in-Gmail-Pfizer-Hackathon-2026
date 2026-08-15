@@ -48,7 +48,7 @@ A Gmail-like inbox that automatically:
 ---
 
 ## Requirements
-- Python 3.10+ (you have 3.12.10 ✅)
+- Python 3.10+
 - A Google Cloud OAuth Client (Desktop) with Gmail API enabled
 - A DeepSeek API key
 
